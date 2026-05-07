@@ -6,5 +6,7 @@ namespace Dewi.ViewModel
     {
         public Hero Hero { get; set; }
         public HeroInfo HeroInfo { get; set; }
+        public List<Blog> Blog { get; set; }
+        
     }
 }

@@ -292,3 +292,4 @@ C:\Users\asus\OneDrive\Desktop\Dewi_MVC\Dewi\Dewi\obj\Debug\net10.0\compressed\2
 C:\Users\asus\OneDrive\Desktop\Dewi_MVC\Dewi\Dewi\obj\Debug\net10.0\compressed\gxr846dman-{0}-wkij6wtprp-wkij6wtprp.gz
 C:\Users\asus\OneDrive\Desktop\Dewi_MVC\Dewi\Dewi\obj\Debug\net10.0\compressed\v1elh04lva-{0}-9wtfm7j0ok-9wtfm7j0ok.gz
 C:\Users\asus\OneDrive\Desktop\Dewi_MVC\Dewi\Dewi\obj\Debug\net10.0\compressed\u3b9tm77zc-{0}-vjom3bl46k-vjom3bl46k.gz
+C:\Users\asus\OneDrive\Desktop\Dewi_MVC\Dewi\Dewi\obj\Debug\net10.0\Dewi.sourcelink.json

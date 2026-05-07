@@ -26,7 +26,9 @@ namespace Dewi.Controllers
             HomeVM vm = new HomeVM
             {
                 Hero = _context.Heros.FirstOrDefault(),
-                HeroInfo = _context.HeroInfos.FirstOrDefault()
+                HeroInfo = _context.HeroInfos.FirstOrDefault(),
+                //Blog= _context.Blogs.FirstOrDefault(),
+                Blog = _context.Blogs.Include(x => x.BlogImages).ToList()
             };
 
             return View(vm);
