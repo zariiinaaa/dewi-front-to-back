@@ -5,34 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|c:\\users\\asus\\onedrive\\desktop\\dewi_mvc\\dewi\\dewi\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|solutionrelative:dewi\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|c:\\users\\asus\\onedrive\\desktop\\dewi_mvc\\dewi\\dewi\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|solutionrelative:dewi\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|c:\\users\\asus\\onedrive\\desktop\\dewi_mvc\\dewi\\dewi\\models\\blogimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|solutionrelative:dewi\\models\\blogimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|c:\\users\\asus\\onedrive\\desktop\\dewi_mvc\\dewi\\dewi\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|solutionrelative:dewi\\models\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|c:\\users\\asus\\onedrive\\desktop\\dewi_mvc\\dewi\\dewi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|solutionrelative:dewi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|c:\\users\\asus\\onedrive\\desktop\\dewi_mvc\\dewi\\dewi\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|solutionrelative:dewi\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|c:\\users\\asus\\onedrive\\desktop\\dewi_mvc\\dewi\\dewi\\viewmodel\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|solutionrelative:dewi\\viewmodel\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|c:\\users\\asus\\onedrive\\desktop\\dewi_mvc\\dewi\\dewi\\migrations\\20260506153703_addblogimagerelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F247F87A-F14E-711A-DE59-A84451E2FF3D}|Dewi\\Dewi.csproj|solutionrelative:dewi\\migrations\\20260506153703_addblogimagerelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,80 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "20260506153703_AddBlogImageRelation.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Migrations\\20260506153703_AddBlogImageRelation.cs",
-              "RelativeDocumentMoniker": "Dewi\\Migrations\\20260506153703_AddBlogImageRelation.cs",
-              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Migrations\\20260506153703_AddBlogImageRelation.cs",
-              "RelativeToolTip": "Dewi\\Migrations\\20260506153703_AddBlogImageRelation.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-06T15:37:03.272Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Dewi\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Dewi\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-06T14:20:53.319Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "Dewi\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "Dewi\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAoAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-06T13:31:13.003Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BlogImage.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Models\\BlogImage.cs",
-              "RelativeDocumentMoniker": "Dewi\\Models\\BlogImage.cs",
-              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Models\\BlogImage.cs",
-              "RelativeToolTip": "Dewi\\Models\\BlogImage.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-06T13:29:55.396Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Blog.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Models\\Blog.cs",
-              "RelativeDocumentMoniker": "Dewi\\Models\\Blog.cs",
-              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Models\\Blog.cs",
-              "RelativeToolTip": "Dewi\\Models\\Blog.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-06T13:29:25.874Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Dewi\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Dewi\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwCAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T14:57:16.889Z"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -124,22 +24,11 @@
               "RelativeDocumentMoniker": "Dewi\\Views\\Home\\Index.cshtml",
               "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "Dewi\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAOICAAAAAAAAAAAYwO0CAABZAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-05T15:03:39.837Z",
+              "WhenOpened": "2026-05-08T06:06:59.913Z",
+              "IsPinned": true,
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "HomeVM.cs",
-              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\ViewModel\\HomeVM.cs",
-              "RelativeDocumentMoniker": "Dewi\\ViewModel\\HomeVM.cs",
-              "ToolTip": "C:\\Users\\asus\\OneDrive\\Desktop\\Dewi_MVC\\Dewi\\Dewi\\ViewModel\\HomeVM.cs",
-              "RelativeToolTip": "Dewi\\ViewModel\\HomeVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-05T14:57:49.229Z"
             }
           ]
         }
